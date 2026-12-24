@@ -76,7 +76,7 @@ jobs:
           node-version: 24
       - name: Make sure the labels exist
         run: |
-          gh label create package --force --color 1d76db --description "发布资源包 / Publish a package"
+          gh label create package --force --color 1d76db --description "发布素材包 / Publish a package"
           gh label create withdraw --force --color 6e7781 --description "撤下一个版本 / Withdraw a version"
           gh label create verified --force --color 1a7f37 --description "维护者已验证 / Verified by a maintainer"
           gh label create needs-fix --force --color d93f0b --description "修改正文后会重新检查 / Edit the issue to check again"

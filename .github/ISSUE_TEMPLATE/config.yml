@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: OpenCard 的问题与建议 / OpenCard bugs and ideas
     url: https://github.com/OpenC4rd/OpenCard/issues
-    about: 这里只收资源包，应用本身的问题请到主仓库。Only packages are handled here.
+    about: 这里只收素材包，应用本身的问题请到主仓库。Only packages are handled here.

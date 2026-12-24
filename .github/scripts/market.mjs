@@ -108,32 +108,32 @@ export function buildIndex(records) {
 
 const REASONS = {
   source_missing: [
-    '没有找到包文件。请把 .ocpack 改名为 .zip 后拖进来，或填写 GitHub Release 的下载地址。',
+    '没有找到素材包文件。请把 .ocpack 改名为 .zip 后拖进来，或填写 GitHub Release 的下载地址。',
     'No package file was found. Attach the .ocpack renamed to .zip, or give a GitHub Release download address.',
   ],
   source_ambiguous: [
-    '找到了不止一个包文件。一个 Issue 只能投一个包，请只保留一个附件或下载地址。',
+    '找到了不止一个素材包文件。一个 Issue 只能投一个素材包，请只保留一个附件或下载地址。',
     'More than one package file was found. Keep a single attachment or download address per issue.',
   ],
   source_not_found: [
     '下载地址打不开，请确认文件存在并且公开。',
     'The download address does not work. Make sure that the file exists and is public.',
   ],
-  archive_too_large: ['包超过 64 MiB。', 'The package is larger than 64 MiB.'],
+  archive_too_large: ['素材包超过 64 MiB。', 'The package is larger than 64 MiB.'],
   archive_invalid: [
     '文件不是有效的 .ocpack。请从 OpenCard 重新导出，不要自行重新压缩。',
     'The file is not a valid .ocpack. Export it from OpenCard again and do not repack it.',
   ],
   fingerprint_missing: [
-    '包里没有有效的指纹。请从 OpenCard 重新导出。',
+    '素材包里没有有效的指纹。请从 OpenCard 重新导出。',
     'The package has no valid fingerprint. Export it from OpenCard again.',
   ],
   fingerprint_mismatch: [
-    '包的内容和它的指纹对不上，可能在导出后被改过。请从 OpenCard 重新导出。',
+    '素材包的内容和它的指纹对不上，可能在导出后被改过。请从 OpenCard 重新导出。',
     'The content does not match the fingerprint, so it may have been changed after export. Export it from OpenCard again.',
   ],
   manifest_invalid: [
-    '包的清单读不出来。请从 OpenCard 重新导出。',
+    '素材包的清单读不出来。请从 OpenCard 重新导出。',
     'The package manifest cannot be read. Export it from OpenCard again.',
   ],
   identity_invalid: [
@@ -179,7 +179,7 @@ export const RETRY_COMMENT = [
 ].join('\n')
 
 export const publishedComment = coordinate => [
-  `\`${coordinate}\` 已发布，几分钟后会出现在包集市里。`,
+  `\`${coordinate}\` 已发布，几分钟后会出现在素材包集市里。`,
   `\`${coordinate}\` is published and will show up in the market within a few minutes.`,
 ].join('\n')
 
