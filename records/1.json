@@ -1,0 +1,137 @@
+{
+  "author": "game-icons.net",
+  "name": "game-icons",
+  "version": "1.0.1",
+  "title": "game-icons",
+  "description": "来自 game-icons.net 的 1572 个单色图标，分为 23 个图标集，颜色可随卡牌调整。使用时请注明图标作者，名单见包内的 CREDITS.txt。",
+  "license": "CC BY 3.0",
+  "cover": "covers/1.svg",
+  "fonts": [],
+  "iconSeries": [
+    {
+      "key": "rank",
+      "title": "rank",
+      "count": 74
+    },
+    {
+      "key": "target",
+      "title": "target",
+      "count": 35
+    },
+    {
+      "key": "trap",
+      "title": "trap",
+      "count": 75
+    },
+    {
+      "key": "arimaa",
+      "title": "arimaa",
+      "count": 7
+    },
+    {
+      "key": "cluedo",
+      "title": "cluedo",
+      "count": 11
+    },
+    {
+      "key": "toy",
+      "title": "toy",
+      "count": 48
+    },
+    {
+      "key": "time",
+      "title": "time",
+      "count": 33
+    },
+    {
+      "key": "bag",
+      "title": "bag",
+      "count": 35
+    },
+    {
+      "key": "container",
+      "title": "container",
+      "count": 67
+    },
+    {
+      "key": "gui",
+      "title": "gui",
+      "count": 142
+    },
+    {
+      "key": "symbol",
+      "title": "symbol",
+      "count": 173
+    },
+    {
+      "key": "dice",
+      "title": "dice",
+      "count": 38
+    },
+    {
+      "key": "liquid",
+      "title": "liquid",
+      "count": 128
+    },
+    {
+      "key": "armor",
+      "title": "armor",
+      "count": 66
+    },
+    {
+      "key": "heart",
+      "title": "heart",
+      "count": 66
+    },
+    {
+      "key": "life",
+      "title": "life",
+      "count": 58
+    },
+    {
+      "key": "shield",
+      "title": "shield",
+      "count": 64
+    },
+    {
+      "key": "weapon",
+      "title": "weapon",
+      "count": 174
+    },
+    {
+      "key": "board",
+      "title": "board",
+      "count": 116
+    },
+    {
+      "key": "catan",
+      "title": "catan",
+      "count": 9
+    },
+    {
+      "key": "farm",
+      "title": "farm",
+      "count": 80
+    },
+    {
+      "key": "mineral",
+      "title": "mineral",
+      "count": 34
+    },
+    {
+      "key": "money",
+      "title": "money",
+      "count": 39
+    }
+  ],
+  "url": "https://github.com/OpenC4rd/packages/releases/download/issue-1/game-icons-1.0.1.ocpack",
+  "size": 1472818,
+  "sha256": "4aea086f428ff32f372314af87026bc7b48ce53c6480422eb9ed7d44da765ad0",
+  "fingerprint": "a99a6add1588393b36d254583505989e6cde3536e41c6962328021f7d0b69637",
+  "publishedAt": "2026-12-24T19:48:12Z",
+  "issue": 1,
+  "verified": false,
+  "contributor": "POPCORNBOOM",
+  "contributorId": 47022281,
+  "withdrawn": false
+}

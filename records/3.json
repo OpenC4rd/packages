@@ -1,0 +1,20 @@
+{
+  "author": "opencard-test",
+  "name": "beta",
+  "version": "1.0.0",
+  "title": "测试包 beta",
+  "description": "",
+  "license": "",
+  "fonts": [],
+  "iconSeries": [],
+  "url": "https://github.com/OpenC4rd/packages/releases/download/issue-3/beta-1.0.0.ocpack",
+  "size": 557,
+  "sha256": "6dcebd8d3151a7df6350238d1c86f20171cc3b2bb81b1ee721861b274b5a3347",
+  "fingerprint": "c72a869590406146be76267835b7f2eff474e1b3bc9eda2defdb5980967f7e93",
+  "publishedAt": "2026-12-24T19:48:16Z",
+  "issue": 3,
+  "verified": false,
+  "contributor": "POPCORNBOOM",
+  "contributorId": 47022281,
+  "withdrawn": false
+}

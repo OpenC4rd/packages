@@ -1,4 +1,188 @@
 {
   "schema": 1,
-  "packages": []
+  "packages": [
+    {
+      "author": "game-icons.net",
+      "name": "game-icons",
+      "contributor": "POPCORNBOOM",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "title": "game-icons",
+          "description": "来自 game-icons.net 的 1572 个单色图标，分为 23 个图标集，颜色可随卡牌调整。使用时请注明图标作者，名单见包内的 CREDITS.txt。",
+          "license": "CC BY 3.0",
+          "cover": "covers/1.svg",
+          "fonts": [],
+          "iconSeries": [
+            {
+              "key": "rank",
+              "title": "rank",
+              "count": 74
+            },
+            {
+              "key": "target",
+              "title": "target",
+              "count": 35
+            },
+            {
+              "key": "trap",
+              "title": "trap",
+              "count": 75
+            },
+            {
+              "key": "arimaa",
+              "title": "arimaa",
+              "count": 7
+            },
+            {
+              "key": "cluedo",
+              "title": "cluedo",
+              "count": 11
+            },
+            {
+              "key": "toy",
+              "title": "toy",
+              "count": 48
+            },
+            {
+              "key": "time",
+              "title": "time",
+              "count": 33
+            },
+            {
+              "key": "bag",
+              "title": "bag",
+              "count": 35
+            },
+            {
+              "key": "container",
+              "title": "container",
+              "count": 67
+            },
+            {
+              "key": "gui",
+              "title": "gui",
+              "count": 142
+            },
+            {
+              "key": "symbol",
+              "title": "symbol",
+              "count": 173
+            },
+            {
+              "key": "dice",
+              "title": "dice",
+              "count": 38
+            },
+            {
+              "key": "liquid",
+              "title": "liquid",
+              "count": 128
+            },
+            {
+              "key": "armor",
+              "title": "armor",
+              "count": 66
+            },
+            {
+              "key": "heart",
+              "title": "heart",
+              "count": 66
+            },
+            {
+              "key": "life",
+              "title": "life",
+              "count": 58
+            },
+            {
+              "key": "shield",
+              "title": "shield",
+              "count": 64
+            },
+            {
+              "key": "weapon",
+              "title": "weapon",
+              "count": 174
+            },
+            {
+              "key": "board",
+              "title": "board",
+              "count": 116
+            },
+            {
+              "key": "catan",
+              "title": "catan",
+              "count": 9
+            },
+            {
+              "key": "farm",
+              "title": "farm",
+              "count": 80
+            },
+            {
+              "key": "mineral",
+              "title": "mineral",
+              "count": 34
+            },
+            {
+              "key": "money",
+              "title": "money",
+              "count": 39
+            }
+          ],
+          "url": "https://github.com/OpenC4rd/packages/releases/download/issue-1/game-icons-1.0.1.ocpack",
+          "size": 1472818,
+          "sha256": "4aea086f428ff32f372314af87026bc7b48ce53c6480422eb9ed7d44da765ad0",
+          "fingerprint": "a99a6add1588393b36d254583505989e6cde3536e41c6962328021f7d0b69637",
+          "publishedAt": "2026-12-24T19:48:12Z",
+          "issue": 1,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "author": "opencard-test",
+      "name": "alpha",
+      "contributor": "POPCORNBOOM",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "title": "测试包 alpha",
+          "description": "",
+          "license": "",
+          "fonts": [],
+          "iconSeries": [],
+          "url": "https://github.com/OpenC4rd/packages/releases/download/issue-2/alpha-1.0.0.ocpack",
+          "size": 558,
+          "sha256": "121abf32748a4f2702d34b76249960583cab79946fd69be3c75ba95542d415b2",
+          "fingerprint": "b29f641bbc9f1801028b408070439b72a4ebdb9ae455359954fa34c8c6b63ab0",
+          "publishedAt": "2026-12-24T19:48:14Z",
+          "issue": 2,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "author": "opencard-test",
+      "name": "beta",
+      "contributor": "POPCORNBOOM",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "title": "测试包 beta",
+          "description": "",
+          "license": "",
+          "fonts": [],
+          "iconSeries": [],
+          "url": "https://github.com/OpenC4rd/packages/releases/download/issue-3/beta-1.0.0.ocpack",
+          "size": 557,
+          "sha256": "6dcebd8d3151a7df6350238d1c86f20171cc3b2bb81b1ee721861b274b5a3347",
+          "fingerprint": "c72a869590406146be76267835b7f2eff474e1b3bc9eda2defdb5980967f7e93",
+          "publishedAt": "2026-12-24T19:48:16Z",
+          "issue": 3,
+          "verified": false
+        }
+      ]
+    }
+  ]
 }

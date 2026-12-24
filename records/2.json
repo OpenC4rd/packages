@@ -1,0 +1,20 @@
+{
+  "author": "opencard-test",
+  "name": "alpha",
+  "version": "1.0.0",
+  "title": "测试包 alpha",
+  "description": "",
+  "license": "",
+  "fonts": [],
+  "iconSeries": [],
+  "url": "https://github.com/OpenC4rd/packages/releases/download/issue-2/alpha-1.0.0.ocpack",
+  "size": 558,
+  "sha256": "121abf32748a4f2702d34b76249960583cab79946fd69be3c75ba95542d415b2",
+  "fingerprint": "b29f641bbc9f1801028b408070439b72a4ebdb9ae455359954fa34c8c6b63ab0",
+  "publishedAt": "2026-12-24T19:48:14Z",
+  "issue": 2,
+  "verified": false,
+  "contributor": "POPCORNBOOM",
+  "contributorId": 47022281,
+  "withdrawn": false
+}
