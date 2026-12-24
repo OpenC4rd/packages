@@ -269,7 +269,7 @@ test('bad sources and validator crashes are rejected, failed downloads are retri
   hub.open(5, { file: Buffer.alloc(64 * 1024 * 1024 + 1) })
   await sweep()
   await sweep()
-  assert.match(hub.lastComment(1), /没有找到包文件/)
+  assert.match(hub.lastComment(1), /没有找到素材包文件/)
   assert.match(hub.lastComment(2), /下载地址打不开/)
   assert.match(hub.lastComment(3), /不是有效的/)
   assert.match(hub.lastComment(5), /超过 64 MiB/)
