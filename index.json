@@ -136,29 +136,7 @@
           "fingerprint": "a99a6add1588393b36d254583505989e6cde3536e41c6962328021f7d0b69637",
           "publishedAt": "2026-12-24T19:48:12Z",
           "issue": 1,
-          "verified": false
-        }
-      ]
-    },
-    {
-      "author": "opencard-test",
-      "name": "alpha",
-      "contributor": "POPCORNBOOM",
-      "versions": [
-        {
-          "version": "1.0.0",
-          "title": "测试包 alpha",
-          "description": "",
-          "license": "",
-          "fonts": [],
-          "iconSeries": [],
-          "url": "https://github.com/OpenC4rd/packages/releases/download/issue-2/alpha-1.0.0.ocpack",
-          "size": 558,
-          "sha256": "121abf32748a4f2702d34b76249960583cab79946fd69be3c75ba95542d415b2",
-          "fingerprint": "b29f641bbc9f1801028b408070439b72a4ebdb9ae455359954fa34c8c6b63ab0",
-          "publishedAt": "2026-12-24T19:48:14Z",
-          "issue": 2,
-          "verified": false
+          "verified": true
         }
       ]
     },
@@ -180,6 +158,28 @@
           "fingerprint": "c72a869590406146be76267835b7f2eff474e1b3bc9eda2defdb5980967f7e93",
           "publishedAt": "2026-12-24T19:48:16Z",
           "issue": 3,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "author": "opencard-test",
+      "name": "gamma",
+      "contributor": "POPCORNBOOM",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "title": "测试包 gamma",
+          "description": "",
+          "license": "",
+          "fonts": [],
+          "iconSeries": [],
+          "url": "https://github.com/OpenC4rd/packages/releases/download/issue-4/gamma-1.0.0.ocpack",
+          "size": 559,
+          "sha256": "a48cfb8fe34faf324112924b0e47a40239517e12ce063d1fe3c8da6fb842d31d",
+          "fingerprint": "30d95101c242341481a1d04fb3e5700dc01aad5403b1575f255898d534f59a1a",
+          "publishedAt": "2026-12-24T19:49:59Z",
+          "issue": 4,
           "verified": false
         }
       ]

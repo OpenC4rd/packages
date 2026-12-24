@@ -1,0 +1,20 @@
+{
+  "author": "opencard-test",
+  "name": "gamma",
+  "version": "1.0.0",
+  "title": "测试包 gamma",
+  "description": "",
+  "license": "",
+  "fonts": [],
+  "iconSeries": [],
+  "url": "https://github.com/OpenC4rd/packages/releases/download/issue-4/gamma-1.0.0.ocpack",
+  "size": 559,
+  "sha256": "a48cfb8fe34faf324112924b0e47a40239517e12ce063d1fe3c8da6fb842d31d",
+  "fingerprint": "30d95101c242341481a1d04fb3e5700dc01aad5403b1575f255898d534f59a1a",
+  "publishedAt": "2026-12-24T19:49:59Z",
+  "issue": 4,
+  "verified": false,
+  "contributor": "POPCORNBOOM",
+  "contributorId": 47022281,
+  "withdrawn": false
+}
