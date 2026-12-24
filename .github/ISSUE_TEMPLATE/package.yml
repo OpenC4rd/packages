@@ -1,0 +1,35 @@
+name: 发布资源包 / Publish a package
+description: 提交一个 .ocpack，检查通过后自动发布。Submit an .ocpack; it is published automatically once it passes the checks.
+title: "[包] "
+labels: ["package"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        把 `.ocpack` 改名为 `.zip` 后拖到下面。超过 25 MB 的包请放到你自己的 GitHub Release，再填下载地址。两种方式选一种。
+        提交即表示你有权分发包里的全部内容。发布后的版本不能修改，更新请提高版本号。
+
+        Rename the `.ocpack` to `.zip` and drop it below, or give a GitHub Release download address for files over 25 MB. By submitting you confirm that you have the right to distribute everything in the package.
+  - type: upload
+    id: file
+    attributes:
+      label: 包文件 / Package file
+      description: 改名为 .zip 的 .ocpack，只放一个。One .ocpack renamed to .zip.
+    validations:
+      required: false
+      accept: ".zip"
+  - type: input
+    id: link
+    attributes:
+      label: 下载地址 / Download address
+      description: 仅用于超过 25 MB 的包，最大 64 MiB。Only for files over 25 MB, 64 MiB at most.
+      placeholder: https://github.com/owner/repo/releases/download/v1.0.0/package.ocpack
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: 备注 / Notes
+      description: 可以不填。请不要在这里放其他包的下载地址。Optional. Do not put other package download addresses here.
+    validations:
+      required: false

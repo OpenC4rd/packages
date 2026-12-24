@@ -1,0 +1,93 @@
+name: Catalog
+
+# 投稿与撤下都是 Issue。每次运行都处理所有打开的请求，不只是触发它的那一个：
+# 同一并发组里 GitHub 只保留一个排队的运行，更早排队的会被顶掉。
+on:
+  issues:
+    types: [opened, edited, reopened, labeled, unlabeled]
+  workflow_dispatch:
+
+permissions: {}
+
+# 无关的事件不能进 catalog 组，否则会顶掉正在排队的运行再把自己跳过。
+# 下面的条件和 check 任务的 if 必须一致。
+# 从表单新建时 opened 和 labeled 都会触发；两个都留着，第二次没有事可做，很快结束。
+concurrency:
+  group: >-
+    ${{ (github.event_name == 'workflow_dispatch' || (
+      (contains(github.event.issue.labels.*.name, 'package') || contains(github.event.issue.labels.*.name, 'withdraw')) &&
+      (!github.event.label || contains(fromJSON('["package", "withdraw", "verified"]'), github.event.label.name))
+    )) && 'catalog' || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: >-
+      github.event_name == 'workflow_dispatch' || (
+        (contains(github.event.issue.labels.*.name, 'package') || contains(github.event.issue.labels.*.name, 'withdraw')) &&
+        (!github.event.label || contains(fromJSON('["package", "withdraw", "verified"]'), github.event.label.name))
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - uses: actions/cache@v6
+        id: validator
+        with:
+          path: validator/target/release/ocpack-check
+          key: ocpack-check-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('validator/src/**', 'validator/Cargo.toml', 'validator/Cargo.lock') }}
+      - name: Build the validator
+        if: steps.validator.outputs.cache-hit != 'true'
+        working-directory: validator
+        run: cargo build --release --locked
+      - name: Check open submissions
+        run: node .github/scripts/check.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          VALIDATOR: ${{ github.workspace }}/validator/target/release/ocpack-check
+      - uses: actions/upload-artifact@v7
+        with:
+          name: result
+          path: result/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Make sure the labels exist
+        run: |
+          gh label create package --force --color 1d76db --description "发布资源包 / Publish a package"
+          gh label create withdraw --force --color 6e7781 --description "撤下一个版本 / Withdraw a version"
+          gh label create verified --force --color 1a7f37 --description "维护者已验证 / Verified by a maintainer"
+          gh label create needs-fix --force --color d93f0b --description "修改正文后会重新检查 / Edit the issue to check again"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+      - uses: actions/download-artifact@v8
+        with:
+          name: result
+          path: result
+      - name: Publish, reject and withdraw
+        run: node .github/scripts/publish.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

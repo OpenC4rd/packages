@@ -1,0 +1,19 @@
+name: 撤下一个版本 / Withdraw a version
+description: 从集市撤下你发布的一个版本。Withdraw a version that you published.
+title: "[撤下] "
+labels: ["withdraw"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只有发布者本人或仓库维护者可以撤下。撤下后这个版本号不能再用，已经安装的人不受影响。
+
+        Only the publisher or a maintainer can withdraw a version. Its version number cannot be used again; existing installs are not affected.
+  - type: input
+    id: coordinate
+    attributes:
+      label: 坐标 / Coordinate
+      description: 作者/包名@版本。author/name@version.
+      placeholder: author/name@1.0.0
+    validations:
+      required: true

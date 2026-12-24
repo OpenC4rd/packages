@@ -1,0 +1,13 @@
+[package]
+name = "ocpack-check"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+# 与 OpenCard 的 src-tauri/Cargo.toml 保持同样的版本和特性。
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+zip = { version = "4.6", default-features = false, features = ["deflate"] }
